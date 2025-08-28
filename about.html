@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>mejja organisation</title>
+                <a href="index.html">Home</a>
+                <a href="aboutus.html">About us</a>
+                <a href="product.html">our products</a>
+                <a href="contact.html">contact</a>
+  <link  rel=>
+  <style>
+    :root{
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --accent: #0ea5a4; /* teal */
+      --muted: #6b7280;
+      --shadow: 0 6px 18px rgba(16,24,40,0.06);
+      --radius: 14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: light;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, var(--bg), #eef2f7 80%);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 18px;
+    }
+
+    .container{max-width:1100px;margin:0 auto}
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:32px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:var(--shadow);
+    }
+
+    .title{font-size:1.8rem;font-weight:700;margin:0 0 8px}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+
+    .hero-text p{margin:0 0 12px}
+    .cta{display:inline-block;margin-top:12px;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+
+    /* Quick facts */
+    .facts{display:flex;gap:12px;margin-top:14px}
+    .fact{background:linear-gradient(180deg,rgba(14,165,164,0.06),transparent);padding:10px;border-radius:10px;min-width:96px;text-align:center}
+    .fact strong{display:block;font-size:1.2rem}
+    .fact span{display:block;color:var(--muted);font-size:0.85rem}
+
+    /* Mission + values */
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+    @media(max-width:680px){.grid-2{grid-template-columns:1fr}}
+
+    .values{display:flex;flex-direction:column;gap:10px}
+    .value{display:flex;gap:12px;align-items:flex-start}
+    .value .dot{width:12px;height:12px;border-radius:3px;background:var(--accent);margin-top:6px}
+
+    /* Team */
+    .team{margin-top:20px}
+    .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    @media(max-width:880px){.team-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.team-grid{grid-template-columns:1fr}}
+
+    .member{padding:16px;background:linear-gradient(180deg, #ffffff, #fbfdff);border-radius:12px;text-align:center}
+    .avatar{width:96px;height:96px;border-radius:12px;object-fit:cover;margin:0 auto 12px;display:block}
+    .name{font-weight:600;margin-bottom:4px}
+    .role{color:var(--muted);font-size:0.9rem;margin-bottom:8px}
+
+    /* Footer */
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:0.95rem}
+
+    /* Small touches */
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(14,165,164,0.08);color:var(--accent);font-weight:600;font-size:0.85rem}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero card">
+      <div class="hero-text">
+        <div class="badge">About Us</div>
+        <h1 class="title">We build delightful products that people love</h1>
+        <p class="subtitle">Our team designs and ships useful, reliable software and hardware for communities worldwide.</p>
+
+        <p>Founded in 20XX, <strong>Your Company Name</strong> brings together designers, engineers, and storytellers who care deeply about thoughtful product design and positive customer experiences. We focus on clarity, performance and long-term value.</p>
+
+        <div class="facts">
+          <div class="fact"><strong>12+</strong><span>Years</span></div>
+          <div class="fact"><strong>40+</strong><span>Team members</span></div>
+          <div class="fact"><strong>10k+</strong><span>Happy users</span></div>
+        </div>
+
+        <a class="cta" href="#contact">Contact us</a>
+      </div>
+
+      <div>
+        <!-- You can replace this image with your own. -->
+        <img src="https://via.placeholder.com/420x320.png?text=Team+photo" alt="Team photo" style="width:100%;border-radius:12px;display:block;object-fit:cover;"/>
+      </div>
+    </header>
+
+    <section class="card grid-2">
+      <div>
+        <h2 style="margin:0 0 8px">Our mission</h2>
+        <p style="margin:0 0 12px;color:var(--muted)">To empower creators and small teams with simple, powerful tools that make work more joyful and productive.</p>
+        <ul style="margin:0;padding-left:18px;color:#0f172a;">
+          <li>Make products that are fast and accessible.</li>
+          <li>Prioritize human-centered design.</li>
+          <li>Invest in long-term relationships with customers.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 style="margin:0 0 8px">Our values</h2>
+        <div class="values">
+          <div class="value"><div class="dot" aria-hidden></div><div><strong>Be curious</strong><div style="color:var(--muted);font-size:0.95rem">Ask better questions, keep learning.</div></div></div>
+          <div class="value"><div class="dot" aria-hidden></div><div><strong>Do the right thing</strong><div style="color:var(--muted);font-size:0.95rem">Build ethically and transparently.</div></div></div>
+          <div class="value"><div class="dot" aria-hidden></div><div><strong>Ship with care</strong><div style="color:var(--muted);font-size:0.95rem">Quality matters more than speed alone.</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team card">
+      <h2 style="margin:0 0 12px">Meet the team</h2>
+      <div class="team-grid">
+        <div class="member">
+          <img class="avatar" src="https://via.placeholder.com/96.png?text=AB" alt="Member photo">
+          <div class="name">Maditrwoth cyrus</div>
+          <div class="role">Founder &amp; CEO</div>
+          <div style="color:var(--muted);font-size:0.9rem">Leads product strategy and design.</div>
+        </div>
+
+        <div class="member">
+          <img class="avatar" src="https://via.placeholder.com/96.png?text=MS" alt="Member photo">
+          <div class="name">Giramia Faith</div>
+          <div class="role">Head of Engineering</div>
+          <div style="color:var(--muted);font-size:0.9rem">Builds scalable systems and cares about DX.</div>
+        </div>
+
+        <div class="member">
+          <img class="avatar" src="https://via.placeholder.com/96.png?text=RK" alt="Member photo">
+          <div class="name">Oyirwoth Jamal;</div>
+          <div class="role">Community &amp; Support</div>
+          <div style="color:var(--muted);font-size:0.9rem">Connects with customers and champions feedback.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:18px">
+      <h2 style="margin:0 0 8px">Get in touch</h2>
+      <p style="margin:0 0 12px;color:var(--muted)">Have a question or want to work together? Send us a message.</p>
+      <form action="#" onsubmit="event.preventDefault();alert('Demo form — replace with real backend')" style="display:flex;gap:8px;flex-wrap:wrap">
+        <input type="text" name="name" placeholder="Your name" required style="flex:1;min-width:180px;padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+        <input type="email" name="email" placeholder="Email" required style="flex:1;min-width:220px;padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+        <textarea name="message" placeholder="Message" required style="width:100%;min-height:96px;padding:10px;border-radius:8px;border:1px solid #e6e9ef"></textarea>
+        <button type="submit" style="padding:10px 14px;border-radius:10px;background:var(--accent);color:white;border:0;font-weight:600">Send message</button>
+      </form>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Your Company Name — Crafted with care.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

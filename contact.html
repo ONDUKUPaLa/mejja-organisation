@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+                <a href="index.html">Home</a>
+                <a href="about.html">About us</a>
+                <a href="product.html">our products</a>
+                <a href="contact.html">contact</a>
+  <title>mejja organisation</title>
+  <style>
+
+
+ body{
+            background-color: whitesmoke;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header{
+            background-color: darkslategray;
+            padding: 20px;
+            text-align: center;
+
+        }
+
+        nav{
+            padding: 10px;
+            background-color: black
+            
+        }
+
+        nav a{
+            text-align: center;
+            padding: 5px;
+            margin:0, 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        
+    :root {
+      --bg: #0b1020;
+      --panel: #11172b;
+      --panel-2: #0f1426;
+      --text: #e7ebff;
+      --muted: #9aa3c7;
+      --brand: #5b8cff;
+      --brand-2: #7aa2ff;
+      --accent: #23d3ac;
+      --danger: #ff6b6b;
+      --ring: rgba(123, 161, 255, 0.5);
+      --radius: 16px;
+      --radius-lg: 20px;
+      --shadow: 0 10px 30px rgba(0,0,0,0.35), 0 4px 12px rgba(0,0,0,0.25);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1200px 800px at 80% -20%, #17306b 0%, transparent 60%),
+                  radial-gradient(1000px 700px at -10% 110%, #0d2b3f 0%, transparent 55%),
+                  var(--bg);
+      line-height: 1.4;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 42px; height: 42px; flex: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      box-shadow: inset 0 -6px 12px rgba(0,0,0,0.25), 0 8px 18px rgba(35, 211, 172, 0.25);
+    }
+    .title {
+      font-size: clamp(20px, 3vw, 28px);
+      letter-spacing: 0.2px;
+      margin: 0;
+    }
+    .subtitle { color: var(--muted); margin: 0; font-size: 14px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      grid-column: span 12;
+      background: linear-gradient(180deg, var(--panel), var(--panel-2));
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    @media (min-width: 860px) {
+      .card.half { grid-column: span 6; }
+    }
+
+    .card-head {
+      padding: 18px 20px 10px 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0));
+    }
+    .card-head h2 { margin: 0; font-size: 18px; }
+    .card-head p { margin: 6px 0 0 0; color: var(--muted); font-size: 14px; }
+
+    form { padding: 18px 20px 22px; }
+
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px 16px;
+    }
+
+    .field { grid-column: span 12; }
+    @media (min-width: 640px) {
+      .field.half { grid-column: span 6; }
+    }
+
+    label {
+      display: block;
+      margin: 4px 2px 8px;
+      font-size: 14px;
+      color: #c6cff5;
+    }
+
+    input, textarea, select, button {
+      width: 100%;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.03);
+      color: var(--text);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color .2s, box-shadow .2s, background .2s, transform .06s;
+    }
+    input::placeholder, textarea::placeholder { color: #99a3cc; }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--brand-2);
+      box-shadow: 0 0 0 4px var(--ring);
+      background: rgba(123, 161, 255, 0.06);
+    }
+
+    .help { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      width: auto;
+      padding: 12px 18px;
+      cursor: pointer;
+      border-radius: 999px;
+      font-weight: 600;
+      letter-spacing: .2px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      box-shadow: 0 8px 20px rgba(91, 140, 255, 0.35);
+    }
+    .btn:active { transform: translateY(1px); }
+
+    .btn.secondary {
+      background: transparent;
+      box-shadow: none;
+      color: var(--text);
+    }
+    .btn.secondary:hover { background: rgba(255,255,255,0.06); }
+
+    /* Small niceties */
+    .required::after {
+      content: " *";
+      color: var(--danger);
+    }
+    .note { font-size: 12px; color: var(--muted); margin-left: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1 class="title">Contact </h1>
+        </div>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Form 1: Name / Email / Tel -->
+      <article class="card half" aria-labelledby="basic-form-title">
+        <div class="card-head">
+          <h2 id="basic-form-title">Quick Contact</h2>
+          <p>Collect name, email, and phone number.</p>
+        </div>
+        <form action="#" method="post" novalidate>
+          <div class="fields">
+            <div class="field">
+              <label for="name" class="required">Name</label>
+              <input id="name" name="name" type="text" placeholder= required />
+            </div>
+
+            <div class="field">
+              <label for="email" class="required">Email</label>
+              <input id="email" name="email" type="email" placeholder=required />
+              <p class="help">We'll never share your email.</p>
+            </div>
+
+            <div class="field">
+              <label for="tel" class="required">Telephone</label>
+              <input id="tel" name="tel" type="tel" placeholder= required />
+              <p class="help">Accepts +, spaces, and dashes.</p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn">Submit</button>
+            <button type="reset" class="btn secondary">Reset</button>
+          </div>
+        </form>
+      </article>
+
+      <!-- Form 2: Fullname / Age / City / Feedback / Message -->
+      <article class="card half" aria-labelledby="details-form-title">
+        <div class="card-head">
+          <h2 id="details-form-title">Feedback Form</h2>
+          <p>Fullname, age, city, feedback type, and your message.</p>
+        </div>
+        <form action="#" method="post" novalidate>
+          <div class="fields">
+            <div class="field half">
+              <label for="fullname" class="required">Fullname</label>
+              <input id="fullname" name="fullname" type="text" placeholder= required />
+            </div>
+
+            <div class="field half">
+              <label for="age">Age <span class="note">(optional)</span></label>
+              <input id="age" name="age" type="number" min="1" max="120" placeholder= />
+            </div>
+
+            <div class="field half">
+              <label for="city" class="required">City</label>
+              <input id="city" name="city" type="text" placeholder= required />
+            </div>
+
+            <div class="field half">
+              <label for="feedback" class="required">Feedback</label>
+              <select id="feedback" name="feedback" required>
+                <option value="" selected disabled>Select one</option>
+                <option>General</option>
+                <option>Support</option>
+                <option>Bug Report</option>
+                <option>Feature Request</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field" style="grid-column: span 12;">
+              <label for="message" class="required">Write your message here</label>
+              <textarea id="message" name="message" rows="5" placeholder="Type your message..." required></textarea>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn">Submit</button>
+            <button type="reset" class="btn secondary">Reset</button>
+          </div>
+        </form>
+      </article>
+    </section>
+  </div>
+</body>
+</html>
